@@ -1,0 +1,9 @@
+{
+  "name": "wst-interview-management",
+  "version": "1.0.0",
+  "description": "WST Technologies - Interview Management & Monitoring System",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.13.0" },
+  "license": "UNLICENSED"
+}
